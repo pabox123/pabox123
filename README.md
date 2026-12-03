@@ -1,25 +1,27 @@
 <p align="center">
   <a href="https://github.com/pabox123">
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:2b2f8f,100:4044c4&height=230&section=header&text=Hello!%20I'm%20pabox&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=Systems%20Engineering%20student%20%C2%B7%20Python%20%C2%B7%20Java%20%C2%B7%20Cybersecurity&descAlignY=60&descSize=18&animation=fadeIn" alt="Hello! I'm pabox" width="100%" />
+    <img src="./assets/header.svg" alt="Animated header introducing pabox as a Systems Engineering student focused on Python, Java, and Cybersecurity" width="100%" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=2f81f7&center=true&vCenter=true&width=600&height=44&lines=Software+Developer+%2F+Monster+Lover;Systems+Engineering+student;Python%2C+Java%2C+Django+and+SQL;Learning+cybersecurity+fundamentals;Open+to+open-source+web+projects" alt="Typing headlines" />
+  <img src="./assets/typing.svg" alt="Animated profile headlines about software development, systems engineering, Python, Java, and cybersecurity" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=pabox123&label=Profile%20views&color=4044c4&style=for-the-badge" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=pabox123&label=Profile%20views&color=4044c4&style=for-the-badge" alt="Profile views counter" />
   <a href="https://github.com/pabox123?tab=followers"><img src="https://img.shields.io/github/followers/pabox123?style=for-the-badge&logo=github&logoColor=white&color=4044c4&label=Followers" alt="GitHub followers" /></a>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/miguel-pabon-7710a5412"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://instagram.com/elpabox"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="https://tiktok.com/@rasputin6372"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /></a>
+  <a href="https://www.linkedin.com/in/miguel-pabon-7710a5412"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile" /></a>
+  <a href="https://instagram.com/elpabox"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram profile" /></a>
+  <a href="https://tiktok.com/@rasputin6372"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok profile" /></a>
 </p>
 
-### 🚀 About Me
+<img src="./assets/divider.svg" alt="Animated indigo divider" width="100%" />
+
+## 🚀 About Me
 
 ```console
 pabox@github:~$ whoami
@@ -36,27 +38,29 @@ pabox@github:~$ echo $FUN_FACT
 I'm like a bean under pressure
 ```
 
-### 🛠️ Tech Stack
+<img src="./assets/divider.svg" alt="Animated indigo divider" width="100%" />
+
+## 🛠️ Tech Stack
 
 <p align="center">
   <b>Languages</b><br />
-  <img src="https://skillicons.dev/icons?i=py,java,js,html,css,scala,bash,sql" alt="Python, Java, JavaScript, HTML, CSS, Scala, Bash, SQL" />
+  <img src="https://skillicons.dev/icons?i=py,java,js,html,css,scala,bash,sql&perline=8" alt="Python, Java, JavaScript, HTML, CSS, Scala, Bash, and SQL" />
   <br /><br />
   <b>Frameworks</b><br />
-  <img src="https://skillicons.dev/icons?i=django,spring,fastapi,react" alt="Django, Spring, FastAPI, React" />
+  <img src="https://skillicons.dev/icons?i=django,spring,fastapi,react&perline=8" alt="Django, Spring, FastAPI, and React" />
   <br /><br />
   <b>Data</b><br />
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb,pytorch,tensorflow" alt="PostgreSQL, MongoDB, PyTorch, TensorFlow " />
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,pytorch,tensorflow&perline=8" alt="PostgreSQL, MongoDB, PyTorch, and TensorFlow" />
   <br /><br />
   <b>Tools</b><br />
-  <img src="https://skillicons.dev/icons?i=git,github,linux,idea,vscode,postman,figma,notion" alt="Git, GitHub, Linux, IntelliJ IDEA, VS Code, Postman, Figma, Notion" />
+  <img src="https://skillicons.dev/icons?i=git,github,linux,idea,vscode,postman,figma,notion&perline=8" alt="Git, GitHub, Linux, IntelliJ IDEA, VS Code, Postman, Figma, and Notion" />
   <br /><br />
   <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="Oracle" />
   <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira" />
-  <img src="https://img.shields.io/badge/REST%20API-000000?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST API" />
-</p>   
+  <img src="https://img.shields.io/badge/REST%20API-2f81f7?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST API" />
+</p>
 
-### 🛡️ Cybersecurity, in Progress
+## 🛡️ Cybersecurity, in Progress
 
 I'm learning the fundamentals and looking for labs, CTFs and resources to practice on. If you know a good one, send it my way on [LinkedIn](https://www.linkedin.com/in/miguel-pabon-7710a5412).
 
@@ -67,35 +71,37 @@ Uncomment once you have profiles on these platforms and replace the placeholders
 [![Hack The Box](https://img.shields.io/badge/Hack%20The%20Box-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black)](https://app.hackthebox.com/profile/YOUR_ID)
 -->
 
-### 📊 GitHub Stats
+<img src="./assets/divider.svg" alt="Animated indigo divider" width="100%" />
+
+## 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=pabox123&show_icons=true&theme=tokyonight&title_color=4044c4&icon_color=4044c4&hide_border=true&bg_color=00000000&count_private=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=pabox123&layout=compact&theme=tokyonight&title_color=4044c4&icon_color=4044c4&hide_border=true&bg_color=00000000&langs_count=8" alt="Top languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=pabox123&show_icons=true&theme=transparent&title_color=4044c4&text_color=c9d1d9&icon_color=2f81f7&ring_color=2b2f8f&hide_border=true&bg_color=0d1117&count_private=true" alt="GitHub statistics for pabox123" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pabox123&layout=compact&theme=transparent&title_color=4044c4&text_color=c9d1d9&icon_color=2f81f7&hide_border=true&bg_color=0d1117&langs_count=8" alt="Most used programming languages by pabox123" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-trophy.vercel.app/?username=pabox123&theme=tokyonight&no-frame=true&row=1&column=7&margin-w=12" alt="GitHub trophies" />
+  <img src="https://github-profile-trophy.vercel.app/?username=pabox123&theme=onestar&no-frame=true&no-bg=true&row=1&column=7&margin-w=12&title_color=4044c4" alt="GitHub trophies earned by pabox123" />
 </p>
 
-### 🐍 Contribution Snake
+## 🐍 Contribution Snake
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pabox123/pabox123/output/github-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/pabox123/pabox123/output/github-snake.svg" />
-    <img alt="Contribution snake eating my commits" src="https://raw.githubusercontent.com/pabox123/pabox123/output/github-snake.svg" />
+    <img src="https://raw.githubusercontent.com/pabox123/pabox123/output/github-snake.svg" alt="Animated contribution snake eating pabox123's GitHub contributions" width="100%" />
   </picture>
 </p>
 
-### 📈 Contribution Graph
+## 📈 Contribution Graph
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph-gold-gamma.vercel.app/graph?username=pabox123&bg_color=00000000&color=4044c4&line=4044c4&point=c9d1d9&area=true&hide_border=true" alt="Activity graph" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=pabox123&bg_color=0d1117&color=c9d1d9&line=4044c4&point=2f81f7&area=true&area_color=2b2f8f&hide_border=true" alt="Contribution activity graph for pabox123" />
 </p>
 
 <p align="center"><i>⭐️ From <a href="https://github.com/pabox123">pabox123</a></i></p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:2b2f8f,100:4044c4&height=120&section=footer" alt="Footer wave" width="100%" />
+  <img src="./assets/footer.svg" alt="Animated indigo footer wave" width="100%" />
 </p>

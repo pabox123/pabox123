@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" role="img" aria-labelledby="title desc">
+  <title id="title">Hello, I'm pabox</title><desc id="desc">Systems Engineering student focused on Python, Java, and Cybersecurity.</desc>
+  <defs><linearGradient id="bg" x1="0" x2="1"><stop stop-color="#0d1117"/><stop offset=".55" stop-color="#2b2f8f"/><stop offset="1" stop-color="#4044c4"/></linearGradient><radialGradient id="glow"><stop stop-color="#2f81f7" stop-opacity=".42"/><stop offset="1" stop-color="#2f81f7" stop-opacity="0"/></radialGradient></defs>
+  <rect width="1200" height="260" rx="18" fill="url(#bg)"/><circle cx="1040" cy="40" r="230" fill="url(#glow)" opacity=".65"><animate attributeName="opacity" values=".4;.72;.4" dur="8s" repeatCount="indefinite"/></circle>
+  <path d="M0 210 Q260 170 520 215 T1200 190" fill="none" stroke="#2f81f7" stroke-opacity=".35" stroke-width="2"><animate attributeName="d" dur="10s" repeatCount="indefinite" values="M0 210 Q260 170 520 215 T1200 190;M0 190 Q260 220 520 180 T1200 210;M0 210 Q260 170 520 215 T1200 190"/></path>
+  <g fill="#c9d1d9" font-family="Arial,Helvetica,sans-serif" text-anchor="middle"><text x="600" y="105" font-size="58" font-weight="700" fill="#fff">Hello! I'm pabox</text><text x="600" y="153" font-size="21">Systems Engineering student · Python · Java · Cybersecurity</text></g>
+  <circle cx="92" cy="82" r="5" fill="#2f81f7"/><circle cx="1110" cy="188" r="4" fill="#fff" opacity=".8"/>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 54" role="img" aria-labelledby="title desc">
+  <title id="title">Animated profile headlines</title><desc id="desc">Software Developer and Monster Lover; Systems Engineering student; Python, Java, Django and SQL; Learning cybersecurity fundamentals; Open to open-source web projects to join.</desc>
+  <rect width="900" height="54" rx="27" fill="#0d1117" stroke="#2b2f8f"/>
+  <text x="450" y="34" text-anchor="middle" font-family="monospace" font-size="17" fill="#2f81f7"><tspan>Software Developer / Monster Lover</tspan><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.16;.20;1" dur="20s" repeatCount="indefinite"/></text>
+  <text x="450" y="34" text-anchor="middle" font-family="monospace" font-size="17" fill="#2f81f7" opacity="0"><tspan>Systems Engineering student</tspan><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.16;.20;.36;.40" dur="20s" repeatCount="indefinite"/></text>
+  <text x="450" y="34" text-anchor="middle" font-family="monospace" font-size="17" fill="#2f81f7" opacity="0"><tspan>Python, Java, Django and SQL</tspan><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.36;.40;.56;.60" dur="20s" repeatCount="indefinite"/></text>
+  <text x="450" y="34" text-anchor="middle" font-family="monospace" font-size="17" fill="#2f81f7" opacity="0"><tspan>Learning cybersecurity fundamentals</tspan><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.56;.60;.76;.80" dur="20s" repeatCount="indefinite"/></text>
+  <text x="450" y="34" text-anchor="middle" font-family="monospace" font-size="17" fill="#2f81f7" opacity="0"><tspan>Open to open-source web projects to join</tspan><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.76;.80;.96;1" dur="20s" repeatCount="indefinite"/></text>
+</svg>
