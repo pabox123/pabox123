@@ -76,12 +76,12 @@ Uncomment once you have profiles on these platforms and replace the placeholders
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=pabox123&show_icons=true&theme=transparent&title_color=4044c4&text_color=c9d1d9&icon_color=2f81f7&ring_color=2b2f8f&hide_border=true&bg_color=0d1117&count_private=true" alt="GitHub statistics for pabox123" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pabox123&layout=compact&theme=transparent&title_color=4044c4&text_color=c9d1d9&icon_color=2f81f7&hide_border=true&bg_color=0d1117&langs_count=8" alt="Most used programming languages by pabox123" />
+  <a href="https://github.com/pabox123"><img width="49%" src="https://github-readme-stats.vercel.app/api?username=pabox123&show_icons=true&include_all_commits=true&theme=transparent&title_color=4044c4&text_color=c9d1d9&icon_color=2f81f7&ring_color=2b2f8f&hide_border=true&bg_color=0d1117" alt="GitHub statistics for pabox123" /></a>
+  <a href="https://github.com/pabox123?tab=repositories"><img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pabox123&layout=compact&langs_count=8&theme=transparent&title_color=4044c4&text_color=c9d1d9&icon_color=2f81f7&hide_border=true&bg_color=0d1117" alt="Most used programming languages by pabox123" /></a>
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=pabox123&theme=onestar&no-frame=true&no-bg=true&row=1&column=7&margin-w=12&title_color=4044c4" alt="GitHub trophies earned by pabox123" />
+  <a href="https://github.com/pabox123"><img width="100%" src="https://github-profile-trophy.vercel.app/?username=pabox123&theme=onestar&no-frame=true&no-bg=true&row=1&column=7&margin-w=8" alt="GitHub trophies earned by pabox123" /></a>
 </p>
 
 ## 🐍 Contribution Snake
@@ -97,7 +97,7 @@ Uncomment once you have profiles on these platforms and replace the placeholders
 ## 📈 Contribution Graph
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=pabox123&bg_color=0d1117&color=c9d1d9&line=4044c4&point=2f81f7&area=true&area_color=2b2f8f&hide_border=true" alt="Contribution activity graph for pabox123" />
+  <a href="https://github.com/pabox123"><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=pabox123&theme=github-compact&hide_border=true&area=true&custom_title=Contribution%20Activity" alt="Contribution activity graph for pabox123" /></a>
 </p>
 
 <p align="center"><i>⭐️ From <a href="https://github.com/pabox123">pabox123</a></i></p>
