@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 495 195" role="img" aria-labelledby="title desc">
+  <title id="title">GitHub Stats for pabox123</title>
+  <desc id="desc">Placeholder - will be replaced by metrics workflow</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="50%" stop-color="#161b22"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" x2="1">
+      <stop offset="0%" stop-color="#2b2f8f"/>
+      <stop offset="100%" stop-color="#4044c4"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0" x2="1">
+      <stop offset="0%" stop-color="#2f81f7"/>
+      <stop offset="100%" stop-color="#58a6ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="495" height="195" rx="12" fill="url(#bg)" stroke="#30363d"/>
+  <rect x="24" y="24" width="447" height="4" rx="2" fill="url(#accent)" opacity="0.3"/>
+  <text x="40" y="56" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="600" fill="#e6edf3">📊 GitHub Stats</text>
+  <text x="40" y="88" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#8b949e">Generating stats…</text>
+  <text x="40" y="112" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#6e7681">Run the "Generate GitHub Metrics SVGs" workflow</text>
+  <text x="40" y="130" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#6e7681">to populate this card with real data.</text>
+  <rect x="40" y="150" width="200" height="8" rx="4" fill="#21262d" stroke="#30363d"/>
+  <rect x="40" y="150" width="60" height="8" rx="4" fill="url(#blue)"/>
+  <text x="260" y="156" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#6e7681">placeholder progress</text>
+</svg>
