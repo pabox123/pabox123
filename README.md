@@ -70,12 +70,6 @@ I'm like a bean under pressure
 
 <img src="./assets/divider.svg" alt="Divider" width="100%" />
 
-## 🛡️ Cybersecurity — In Progress
-
-Learning fundamentals and looking for labs, CTFs, and resources to practice. Good recommendations welcome on [LinkedIn](https://www.linkedin.com/in/miguel-pabon-7710a5412).
-
-<img src="./assets/divider.svg" alt="Divider" width="100%" />
-
 ## 📊 GitHub Statistics
 
 <p align="center">
