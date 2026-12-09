@@ -73,23 +73,8 @@ I'm like a bean under pressure
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <a href="https://github.com/pabox123">
-    <img src="./assets/github-stats.svg" alt="GitHub statistics" width="49%" />
-  </a>
-  <a href="https://github.com/pabox123?tab=repositories">
-    <img src="./assets/github-languages.svg" alt="Most used languages" width="49%" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/pabox123?tab=achievements">
-    <img src="./assets/github-achievements.svg" alt="GitHub achievements" width="100%" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/pabox123">
-    <img src="./assets/github-activity.svg" alt="Contribution activity graph" width="100%" />
+  <a href="https://githubcard.com/pabox123/card?utm_source=github&amp;utm_medium=readme">
+    <img src="https://githubcard.com/pabox123.svg" alt="GitHub Stats Card" />
   </a>
 </p>
 
