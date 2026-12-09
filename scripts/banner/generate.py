@@ -197,23 +197,27 @@ def portrait_points(theme: str, rng: np.random.Generator) -> np.ndarray:
         bg = Image.new("RGBA", crop.size, "black")
         bg.alpha_composite(crop)
         prepared = ImageOps.grayscale(bg.convert("RGB"))
-        prepared = ImageOps.autocontrast(prepared, cutoff=1)
-        prepared = ImageEnhance.Contrast(prepared).enhance(1.35)
-        prepared = ImageEnhance.Brightness(prepared).enhance(1.05)
-        prepared = prepared.filter(ImageFilter.UnsharpMask(radius=2.0, percent=160, threshold=1))
+        # Photo-friendly: gentler contrast, preserve midtones for facial detail
+        prepared = ImageOps.autocontrast(prepared, cutoff=2)
+        prepared = ImageEnhance.Contrast(prepared).enhance(1.15)
+        prepared = ImageEnhance.Brightness(prepared).enhance(1.0)
+        prepared = prepared.filter(ImageFilter.UnsharpMask(radius=1.5, percent=120, threshold=2))
     else:
         bg = Image.new("RGBA", crop.size, "white")
         bg.alpha_composite(crop)
         prepared = ImageOps.grayscale(bg.convert("RGB"))
-        prepared = ImageOps.autocontrast(prepared, cutoff=1)
-        prepared = ImageEnhance.Contrast(prepared).enhance(1.25)
-        prepared = ImageEnhance.Brightness(prepared).enhance(1.05)
-        prepared = prepared.filter(ImageFilter.UnsharpMask(radius=2.0, percent=150, threshold=1))
+        prepared = ImageOps.autocontrast(prepared, cutoff=2)
+        prepared = ImageEnhance.Contrast(prepared).enhance(1.1)
+        prepared = ImageEnhance.Brightness(prepared).enhance(1.0)
+        prepared = prepared.filter(ImageFilter.UnsharpMask(radius=1.5, percent=110, threshold=2))
 
     bits = floyd_steinberg(np.asarray(prepared))
-    active = bits  # Always use lit pixels for consistent dither look
     if theme == "dark":
-        active &= alpha > 0.08
+        # On black bg: lit pixels (white) = face detail
+        active = bits & (alpha > 0.05)
+    else:
+        # On white bg: dark pixels = face detail (invert)
+        active = ~bits & (alpha > 0.05)
 
     # Keep the full 300×340 lattice — skipping 2×2 cells was the soft/blurry look.
     ys, xs = np.where(active)
