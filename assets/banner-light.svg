@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
+  <title id="title">pabox — Systems Engineering Student</title>
+  <desc id="desc">Banner with city-pop sunset gradient (light theme), perspective grid, and sun. Text: pabox — Systems Engineering Student. Python · Java · Django · SQL</desc>
+  <defs>
+    <!-- Light sunset gradient background -->
+    <linearGradient id="skyGradient" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fafafa"/>
+      <stop offset="35%" stop-color="#f0eef5"/>
+      <stop offset="65%" stop-color="#e8dff0"/>
+      <stop offset="100%" stop-color="#e0d8e8"/>
+    </linearGradient>
+    <!-- Sun glow -->
+    <radialGradient id="sunGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#e8798f" stop-opacity="0.9"/>
+      <stop offset="40%" stop-color="#b08ef0" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#6bc4bd" stop-opacity="0"/>
+    </radialGradient>
+    <!-- Grid lines gradient -->
+    <linearGradient id="gridFade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e8798f" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#6bc4bd" stop-opacity="0.08"/>
+    </linearGradient>
+    <!-- Accent line gradient -->
+    <linearGradient id="accentLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#e8798f"/>
+      <stop offset="50%" stop-color="#b08ef0"/>
+      <stop offset="100%" stop-color="#6bc4bd"/>
+    </linearGradient>
+    <!-- Text glow -->
+    <filter id="textGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="280" fill="url(#skyGradient)"/>
+
+  <!-- Perspective grid (city-pop style) -->
+  <g stroke="url(#gridFade)" stroke-width="1.5" fill="none">
+    <!-- Horizontal lines converging to horizon -->
+    <g>
+      <line x1="0" y1="200" x2="1200" y2="200" stroke-opacity="0.5"/>
+      <line x1="0" y1="215" x2="1200" y2="215" stroke-opacity="0.45"/>
+      <line x1="0" y1="232" x2="1200" y2="232" stroke-opacity="0.4"/>
+      <line x1="0" y1="252" x2="1200" y2="252" stroke-opacity="0.35"/>
+      <line x1="0" y1="275" x2="1200" y2="275" stroke-opacity="0.25"/>
+    </g>
+    <!-- Vertical lines in perspective -->
+    <g>
+      <line x1="150" y1="140" x2="100" y2="280" stroke-opacity="0.3"/>
+      <line x1="300" y1="155" x2="200" y2="280" stroke-opacity="0.3"/>
+      <line x1="450" y1="165" x2="350" y2="280" stroke-opacity="0.28"/>
+      <line x1="600" y1="170" x2="550" y2="280" stroke-opacity="0.28"/>
+      <line x1="750" y1="165" x2="850" y2="280" stroke-opacity="0.28"/>
+      <line x1="900" y1="155" x2="1000" y2="280" stroke-opacity="0.3"/>
+      <line x1="1050" y1="140" x2="1100" y2="280" stroke-opacity="0.3"/>
+    </g>
+  </g>
+
+  <!-- Sun -->
+  <circle cx="980" cy="80" r="55" fill="url(#sunGlow)">
+    <animate attributeName="r" values="55;58;55" dur="4s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.85;1;0.85" dur="4s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="980" cy="80" r="30" fill="#e8798f" opacity="0.9">
+    <animate attributeName="r" values="30;32;30" dur="3s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Sun reflection on grid -->
+  <ellipse cx="980" cy="220" rx="80" ry="8" fill="#e8798f" opacity="0.15">
+    <animate attributeName="opacity" values="0.15;0.25;0.15" dur="3s" repeatCount="indefinite"/>
+  </ellipse>
+
+  <!-- Floating geometric shapes (city-pop aesthetic) -->
+  <g fill="none" stroke-width="1.5">
+    <rect x="100" y="60" width="40" height="40" rx="4" stroke="#e8798f" opacity="0.4">
+      <animate attributeName="x" values="100;110;100" dur="6s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="rotate" from="0 120 80" to="360 120 80" dur="20s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="1100" cy="180" r="18" stroke="#6bc4bd" opacity="0.35">
+      <animate attributeName="cy" values="180;170;180" dur="5s" repeatCount="indefinite"/>
+    </circle>
+    <polygon points="50,120 65,100 80,120 50,120" stroke="#b08ef0" opacity="0.3" fill="none">
+      <animate attributeName="opacity" values="0.3;0.5;0.3" dur="4s" repeatCount="indefinite"/>
+    </polygon>
+  </g>
+
+  <!-- Accent divider line -->
+  <line x1="100" y1="170" x2="1100" y2="170" stroke="url(#accentLine)" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+
+  <!-- Main text -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" filter="url(#textGlow)">
+    <!-- Name and title -->
+    <text x="600" y="115" font-size="42" font-weight="700" fill="#18181b" letter-spacing="1">pabox</text>
+    <text x="600" y="148" font-size="18" font-weight="400" fill="#e8798f" letter-spacing="0.5">— Systems Engineering Student —</text>
+
+    <!-- Tech stack line -->
+    <text x="600" y="188" font-size="15" font-weight="400" fill="#b08ef0" letter-spacing="0.3">Python  ·  Java  ·  Django  ·  SQL</text>
+
+    <!-- Subtle animated cursor -->
+    <text x="600" y="218" font-size="12" fill="#6bc4bd" opacity="0.8">
+      <tspan>$ </tspan><tspan class="cmd">whoami</tspan>
+      <animate attributeName="opacity" values="0.8;1;0.8" dur="2s" repeatCount="indefinite"/>
+    </text>
+  </g>
+
+  <!-- Corner decorations -->
+  <g fill="none" stroke-width="2" stroke-linecap="round">
+    <path d="M40,40 L80,40 M40,40 L40,80" stroke="#e8798f" opacity="0.5"/>
+    <path d="M1160,40 L1120,40 M1160,40 L1160,80" stroke="#b08ef0" opacity="0.5"/>
+    <path d="M40,240 L80,240 M40,240 L40,200" stroke="#6bc4bd" opacity="0.5"/>
+    <path d="M1160,240 L1120,240 M1160,240 L1160,200" stroke="#e8b879" opacity="0.5"/>
+  </g>
+</svg>
