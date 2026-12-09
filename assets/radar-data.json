@@ -1,0 +1,30 @@
+{
+  "skills": {
+    "title": "Skills Radar",
+    "axes": [
+      "Backend (Spring / Django / FastAPI)",
+      "Databases (PostgreSQL / MongoDB / Oracle)",
+      "REST APIs & Auth (JWT)",
+      "Git & GitHub",
+      "Linux",
+      "Frontend (React)",
+      "Machine Learning (PyTorch / TensorFlow)"
+    ],
+    "values": [7, 7, 7, 7, 6, 5, 4],
+    "max_value": 10
+  },
+  "languages": {
+    "title": "Languages Radar",
+    "axes": [
+      "Java",
+      "Python",
+      "SQL",
+      "JavaScript",
+      "HTML/CSS",
+      "Bash",
+      "Scala"
+    ],
+    "values": [8, 7, 7, 6, 6, 5, 3],
+    "max_value": 10
+  }
+}
