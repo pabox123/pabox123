@@ -187,7 +187,7 @@ def portrait_points(theme: str, rng: np.random.Generator) -> np.ndarray:
     crop_w = int(w * 0.60)
     crop_h = int(crop_w * (340 / 300))
     left = (w - crop_w) // 2
-    top = int(h * 0.02)  # Start higher to avoid face at bottom edge
+    top = int(h * 0.20)  # Start lower in source to move face up in crop
     crop = source.crop((left, top, left + crop_w, top + crop_h)).resize((300, 340), Image.Resampling.LANCZOS)
     rgb = crop.convert("RGB")
     alpha = np.asarray(crop.getchannel("A"), dtype=np.float32) / 255.0
