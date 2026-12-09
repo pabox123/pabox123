@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 700 380" role="img" aria-labelledby="title desc">
+  <title id="title">whoami — pabox</title>
+  <desc id="desc">Terminal simulation showing whoami output, now.txt with current status, and a fun fact. No cybersecurity mentions.</desc>
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0d0d14"/>
+      <stop offset="100%" stop-color="#17171c"/>
+    </linearGradient>
+    <linearGradient id="headerGrad" x1="0" x2="1">
+      <stop offset="0%" stop-color="#1a1a2e"/>
+      <stop offset="100%" stop-color="#17171c"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0" x2="1">
+      <stop offset="0%" stop-color="#f78ca0"/>
+      <stop offset="50%" stop-color="#c7a4f5"/>
+      <stop offset="100%" stop-color="#76d8d2"/>
+    </linearGradient>
+    <linearGradient id="promptGrad" x1="0" x2="1">
+      <stop offset="0%" stop-color="#f78ca0"/>
+      <stop offset="100%" stop-color="#c7a4f5"/>
+    </linearGradient>
+    <filter id="scanline" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9 0.01" numOctaves="1" stitchTiles="stitch" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="bw"/>
+      <feBlend mode="multiply" in="SourceGraphic" in2="bw"/>
+    </filter>
+    <filter id="textGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="1.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Terminal background -->
+  <rect width="700" height="380" rx="12" fill="url(#bgGrad)" filter="url(#scanline)"/>
+  <rect width="700" height="40" rx="12" fill="url(#headerGrad)" y="0"/>
+
+  <!-- Terminal header bar -->
+  <g>
+    <circle cx="24" cy="20" r="8" fill="#ff5f56" opacity="0.9"/>
+    <circle cx="50" cy="20" r="8" fill="#ffbd2e" opacity="0.9"/>
+    <circle cx="76" cy="20" r="8" fill="#27c93f" opacity="0.9"/>
+  </g>
+
+  <!-- Terminal title -->
+  <text x="350" y="26" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#8b8ba0" text-anchor="middle" font-weight="500">pabox@github:~$</text>
+
+  <!-- Content area -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#e4e4e7" filter="url(#textGlow)">
+    <!-- whoami command -->
+    <text x="30" y="75">
+      <tspan fill="url(#promptGrad)">pabox@github:~$ </tspan>
+      <tspan fill="#f78ca0">whoami</tspan>
+    </text>
+    <text x="60" y="100" fill="#a1a1aa">pabox, software developer and monster lover</text>
+
+    <!-- cat now.txt command -->
+    <text x="30" y="145">
+      <tspan fill="url(#promptGrad)">pabox@github:~$ </tspan>
+      <tspan fill="#f78ca0">cat now.txt</tspan>
+    </text>
+
+    <!-- now.txt content -->
+    <g fill="#c7a4f5">
+      <text x="60" y="180">studying   Systems Engineering</text>
+      <text x="60" y="205">looking    for open-source web development projects to join</text>
+      <text x="60" y="230">ask me     Python, Java, Django, SQL</text>
+    </g>
+
+    <!-- echo $FUN_FACT command -->
+    <text x="30" y="275">
+      <tspan fill="url(#promptGrad)">pabox@github:~$ </tspan>
+      <tspan fill="#f78ca0">echo $FUN_FACT</tspan>
+    </text>
+    <text x="60" y="300" fill="#f3d29b" font-style="italic">"I'm like a bean under pressure"</text>
+
+    <!-- Blinking cursor at the end -->
+    <text x="30" y="345">
+      <tspan fill="url(#promptGrad)">pabox@github:~$ </tspan>
+      <tspan fill="#76d8d2" class="cursor">_</tspan>
+    </text>
+  </g>
+
+  <!-- Animated cursor blink -->
+  <animate xlink:href=".//*[@class='cursor']" attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+
+  <!-- Bottom accent line -->
+  <line x1="30" y1="355" x2="670" y2="355" stroke="url(#accentGrad)" stroke-width="1" opacity="0.3"/>
+</svg>

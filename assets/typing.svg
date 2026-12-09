@@ -1,9 +1,35 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 54" role="img" aria-labelledby="title desc">
-  <title id="title">Animated profile headlines</title><desc id="desc">Software Developer and Monster Lover; Systems Engineering student; Python, Java, Django and SQL; Learning cybersecurity fundamentals; Open to open-source web projects to join.</desc>
-  <rect width="900" height="54" rx="27" fill="#0d1117" stroke="#2b2f8f"/>
-  <text x="450" y="34" text-anchor="middle" font-family="monospace" font-size="17" fill="#2f81f7"><tspan>Software Developer / Monster Lover</tspan><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.16;.20;1" dur="20s" repeatCount="indefinite"/></text>
-  <text x="450" y="34" text-anchor="middle" font-family="monospace" font-size="17" fill="#2f81f7" opacity="0"><tspan>Systems Engineering student</tspan><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.16;.20;.36;.40" dur="20s" repeatCount="indefinite"/></text>
-  <text x="450" y="34" text-anchor="middle" font-family="monospace" font-size="17" fill="#2f81f7" opacity="0"><tspan>Python, Java, Django and SQL</tspan><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.36;.40;.56;.60" dur="20s" repeatCount="indefinite"/></text>
-  <text x="450" y="34" text-anchor="middle" font-family="monospace" font-size="17" fill="#2f81f7" opacity="0"><tspan>Learning cybersecurity fundamentals</tspan><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.56;.60;.76;.80" dur="20s" repeatCount="indefinite"/></text>
-  <text x="450" y="34" text-anchor="middle" font-family="monospace" font-size="17" fill="#2f81f7" opacity="0"><tspan>Open to open-source web projects to join</tspan><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.76;.80;.96;1" dur="20s" repeatCount="indefinite"/></text>
+  <title id="title">Animated profile headlines</title>
+  <desc id="desc">Systems Engineering student; Python, Java, Django and SQL; Open to open-source web projects to join</desc>
+  <defs>
+    <linearGradient id="bgGrad" x1="0" x2="1">
+      <stop offset="0%" stop-color="#17171c"/>
+      <stop offset="100%" stop-color="#1a1a2e"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0" x2="1">
+      <stop offset="0%" stop-color="#f78ca0"/>
+      <stop offset="50%" stop-color="#c7a4f5"/>
+      <stop offset="100%" stop-color="#76d8d2"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="54" rx="27" fill="url(#bgGrad)" stroke="url(#accentGrad)" stroke-width="1.5"/>
+  <text x="450" y="34" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="url(#accentGrad)">
+    <tspan>$ </tspan>
+    <tspan>Systems Engineering student</tspan>
+    <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.2;.25;1" dur="16s" repeatCount="indefinite"/>
+  </text>
+  <text x="450" y="34" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="url(#accentGrad)" opacity="0">
+    <tspan>$ </tspan>
+    <tspan>Python, Java, Django, SQL</tspan>
+    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.25;.3;.55;.6" dur="16s" repeatCount="indefinite"/>
+  </text>
+  <text x="450" y="34" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="url(#accentGrad)" opacity="0">
+    <tspan>$ </tspan>
+    <tspan>Open to open-source web projects</tspan>
+    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.6;.65;.9;.95" dur="16s" repeatCount="indefinite"/>
+  </text>
+  <!-- Blinking cursor -->
+  <rect x="520" y="18" width="2" height="20" fill="url(#accentGrad)">
+    <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+  </rect>
 </svg>
