@@ -81,12 +81,12 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/skills-radar-dark.svg?v=2" />
     <source media="(prefers-color-scheme: light)" srcset="assets/skills-radar-light.svg?v=2" />
-    <img src="assets/skills-radar-dark.svg?v=2" alt="Skills Radar: Backend 7, Databases 7, REST APIs & Auth 7, Git & GitHub 7, Linux 6, Frontend 5, Machine Learning 4" width="49%" />
+    <img src="assets/skills-radar-dark.svg?v=2" alt="Skills Radar: Backend 7, Databases 7, REST APIs & Auth 7, Git & GitHub 8, Linux 9, Frontend 5, Machine Learning 7" width="49%" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/languages-radar-dark.svg?v=2" />
     <source media="(prefers-color-scheme: light)" srcset="assets/languages-radar-light.svg?v=2" />
-    <img src="assets/languages-radar-dark.svg?v=2" alt="Languages Radar: Java 8, Python 7, SQL 7, JavaScript 6, HTML/CSS 6, Bash 5, Scala 3" width="49%" />
+    <img src="assets/languages-radar-dark.svg?v=2" alt="Languages Radar: Java 9, Python 8, SQL 7, JavaScript 6, HTML/CSS 6, Bash 8, Scala 6" width="49%" />
   </picture>
 </p>
 
