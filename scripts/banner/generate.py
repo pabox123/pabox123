@@ -184,10 +184,13 @@ def portrait_points(theme: str, rng: np.random.Generator) -> np.ndarray:
     source = Image.open(SOURCE).convert("RGBA")
     # Tighter head + shoulders crop so face detail fills the VISUAL.MAP frame.
     w, h = source.size
-    crop_w = int(w * 0.60)
+    CROP_W_FRAC = 0.78   
+    CENTER_X_FRAC = 0.54
+    TOP_FRAC = 0.19      
+    crop_w = int(w * CROP_W_FRAC)
     crop_h = int(crop_w * (340 / 300))
-    left = (w - crop_w) // 2
-    top = int(h * 0.20)  # Start lower in source to move face up in crop
+    left = int(w * CENTER_X_FRAC - crop_w / 2)
+    top = int(h * TOP_FRAC)
     crop = source.crop((left, top, left + crop_w, top + crop_h)).resize((300, 340), Image.Resampling.LANCZOS)
     rgb = crop.convert("RGB")
     alpha = np.asarray(crop.getchannel("A"), dtype=np.float32) / 255.0
