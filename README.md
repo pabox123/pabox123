@@ -86,7 +86,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/languages-radar-dark.svg?v=2" />
     <source media="(prefers-color-scheme: light)" srcset="assets/languages-radar-light.svg?v=2" />
-    <img src="assets/languages-radar-dark.svg?v=2" alt="Languages Radar: Java 9, Python 8, SQL 7, JavaScript 6, HTML/CSS 6, Bash 8, Scala 6" width="49%" />
+    <img src="assets/languages-radar-dark.svg?v=2" alt="Languages Radar: Java 10, Python 9, SQL 8, JavaScript 6, HTML/CSS 6, Bash 9, Scala 6" width="49%" />
   </picture>
 </p>
 
