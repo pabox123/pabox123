@@ -45,10 +45,14 @@ def floyd_steinberg(gray: np.ndarray) -> np.ndarray:
 def process_portrait(theme: str) -> np.ndarray:
     img = Image.open(SOURCE).convert("RGBA")
     w, h = img.size
-    crop_w = int(w * 0.60)
+    # Wider crop + start lower to catch the face (source has empty space at top).
+    CROP_W_FRAC = 0.90    # wider = face smaller, more head visible
+    CENTER_X_FRAC = 0.54
+    TOP_FRAC = 0.23       # start lower in source image to skip empty top space
+    crop_w = int(w * CROP_W_FRAC)
     crop_h = int(crop_w * (340 / 300))
-    left = (w - crop_w) // 2
-    top = int(h * 0.20)  # Start lower in source to move face up in crop
+    left = int(w * CENTER_X_FRAC - crop_w / 2)
+    top = int(h * TOP_FRAC)
     crop = img.crop((left, top, left + crop_w, top + crop_h)).resize((300, 340), Image.Resampling.LANCZOS)
     alpha = np.asarray(crop.getchannel("A"), dtype=np.float32) / 255.0
 
@@ -98,10 +102,13 @@ def main():
 
     img = Image.open(SOURCE).convert("RGBA")
     w, h = img.size
-    crop_w = int(w * 0.60)
+    # Wider crop + start lower to catch the face (source has empty space at top).
+    CROP_W_FRAC = 0.90
+    TOP_FRAC = 0.23
+    crop_w = int(w * CROP_W_FRAC)
     crop_h = int(crop_w * (340 / 300))
-    left = (w - crop_w) // 2
-    top = int(h * 0.20)  # Start lower in source to move face up in crop
+    left = int(w * 0.54 - crop_w / 2)
+    top = int(h * TOP_FRAC)
     crop = img.crop((left, top, left + crop_w, top + crop_h)).resize((300, 340), Image.Resampling.LANCZOS)
 
     # Save the cropped color version for reference

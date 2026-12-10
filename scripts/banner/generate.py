@@ -182,11 +182,11 @@ def floyd_steinberg(gray: np.ndarray) -> np.ndarray:
 def portrait_points(theme: str, rng: np.random.Generator) -> np.ndarray:
     """Return sampled x/y banner coordinates from a 300x340 dither grid."""
     source = Image.open(SOURCE).convert("RGBA")
-    # Tighter head + shoulders crop so face detail fills the VISUAL.MAP frame.
+    # Wider crop + start lower to catch the face (source has empty space at top).
     w, h = source.size
-    CROP_W_FRAC = 0.78   
+    CROP_W_FRAC = 0.90    # wider = face smaller, more head visible
     CENTER_X_FRAC = 0.54
-    TOP_FRAC = 0.19      
+    TOP_FRAC = 0.23       # start lower in source image to skip empty top space
     crop_w = int(w * CROP_W_FRAC)
     crop_h = int(crop_w * (340 / 300))
     left = int(w * CENTER_X_FRAC - crop_w / 2)
