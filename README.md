@@ -30,48 +30,25 @@
 ### $ cat tech-stack.yaml
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,java,js,html,css,scala,bash,sql&perline=8&theme=dark" alt="Python, Java, JavaScript, HTML, CSS, Scala, Bash, SQL" />
+  <img src="https://skillicons.dev/icons?i=py,java,js,html,css,scala,bash,sql,spring,django,fastapi,react,postgres,mongodb,pytorch,tensorflow,git,github,linux,idea,vscode,postman,figma,notion&perline=12&theme=dark" alt="Tech Stack" />
 </p>
 
 <div align="center">
 
-| `pabox:~$ cat tech-stack.yaml` |
-| :--- |
-| `languages:` |
-| `├─ python`  <img src="https://skillicons.dev/icons?i=py&theme=dark" height="16" alt="Python" /> **Python** — Core language, Django, FastAPI, scripting |
-| `├─ java`  <img src="https://skillicons.dev/icons?i=java&theme=dark" height="16" alt="Java" /> **Java** — Spring Boot, OOP, backend services |
-| `├─ javascript`  <img src="https://skillicons.dev/icons?i=js&theme=dark" height="16" alt="JavaScript" /> **JavaScript** — ES6+, Node.js basics |
-| `├─ html`  <img src="https://skillicons.dev/icons?i=html&theme=dark" height="16" alt="HTML" /> **HTML** — Semantic markup, accessibility |
-| `├─ css`  <img src="https://skillicons.dev/icons?i=css&theme=dark" height="16" alt="CSS" /> **CSS** — Flexbox, Grid, animations |
-| `├─ scala`  <img src="https://skillicons.dev/icons?i=scala&theme=dark" height="16" alt="Scala" /> **Scala** — Functional programming basics |
-| `├─ bash`  <img src="https://skillicons.dev/icons?i=bash&theme=dark" height="16" alt="Bash" /> **Bash** — Scripting, automation |
-| `╰─ sql`  <img src="https://skillicons.dev/icons?i=sql&theme=dark" height="16" alt="SQL" /> **SQL** — Queries, joins, optimization |
-| `frameworks:` |
-| `├─ django`  <img src="https://skillicons.dev/icons?i=django&theme=dark" height="16" alt="Django" /> **Django** — ORM, auth, REST APIs |
-| `├─ spring`  <img src="https://skillicons.dev/icons?i=spring&theme=dark" height="16" alt="Spring" /> **Spring Boot** — Dependency injection, JPA |
-| `├─ fastapi`  <img src="https://skillicons.dev/icons?i=fastapi&theme=dark" height="16" alt="FastAPI" /> **FastAPI** — Async APIs, Pydantic |
-| `╰─ react`  <img src="https://skillicons.dev/icons?i=react&theme=dark" height="16" alt="React" /> **React** — Hooks, context, component design |
-| `data_ml:` |
-| `├─ postgres`  <img src="https://skillicons.dev/icons?i=postgres&theme=dark" height="16" alt="PostgreSQL" /> **PostgreSQL** — Relational data, advanced queries |
-| `├─ mongodb`  <img src="https://skillicons.dev/icons?i=mongodb&theme=dark" height="16" alt="MongoDB" /> **MongoDB** — Document modeling, aggregation |
-| `├─ pytorch`  <img src="https://skillicons.dev/icons?i=pytorch&theme=dark" height="16" alt="PyTorch" /> **PyTorch** — Tensors, neural nets basics |
-| `╰─ tensorflow`  <img src="https://skillicons.dev/icons?i=tensorflow&theme=dark" height="16" alt="TensorFlow" /> **TensorFlow** — Keras, model building |
-| `tools_platforms:` |
-| `├─ git`  <img src="https://skillicons.dev/icons?i=git&theme=dark" height="16" alt="Git" /> **Git** — Version control, workflows |
-| `├─ github`  <img src="https://skillicons.dev/icons?i=github&theme=dark" height="16" alt="GitHub" /> **GitHub** — Actions, PRs, projects |
-| `├─ linux`  <img src="https://skillicons.dev/icons?i=linux&theme=dark" height="16" alt="Linux" /> **Linux** — CLI, shell, permissions |
-| `├─ idea`  <img src="https://skillicons.dev/icons?i=idea&theme=dark" height="16" alt="IntelliJ IDEA" /> **IntelliJ IDEA** — Java/Kotlin IDE |
-| `├─ vscode`  <img src="https://skillicons.dev/icons?i=vscode&theme=dark" height="16" alt="VS Code" /> **VS Code** — Extensions, debugging |
-| `├─ postman`  <img src="https://skillicons.dev/icons?i=postman&theme=dark" height="16" alt="Postman" /> **Postman** — API testing, collections |
-| `├─ figma`  <img src="https://skillicons.dev/icons?i=figma&theme=dark" height="16" alt="Figma" /> **Figma** — UI design, prototyping |
-| `╰─ notion`  <img src="https://skillicons.dev/icons?i=notion&theme=dark" height="16" alt="Notion" /> **Notion** — Docs, planning, wiki |
-| `extras:` |
-| `├─ oracle`  <img src="https://img.shields.io/badge/Oracle-F80000?style=flat&logo=oracle&logoColor=white" alt="Oracle" /> **Oracle** — Enterprise database |
-| `├─ jira`  <img src="https://img.shields.io/badge/Jira-0052CC?style=flat&logo=jira&logoColor=white" alt="Jira" /> **Jira** — Agile, issue tracking |
-| `╰─ rest_api`  <img src="https://img.shields.io/badge/REST_API-2f81f7?style=flat&logo=fastapi&logoColor=white" alt="REST API" /> **REST API** — Design, JWT auth, docs |
-| `status: learning · environment: development` |
+| **Languages** | **Frameworks** | **Data & ML** | **Tools & Platforms** | **Extras** |
+| :---: | :---: | :---: | :---: | :---: |
+| <img src="https://skillicons.dev/icons?i=py&theme=dark" height="32" alt="Python" title="Python" /> | <img src="https://skillicons.dev/icons?i=django&theme=dark" height="32" alt="Django" title="Django" /> | <img src="https://skillicons.dev/icons?i=postgres&theme=dark" height="32" alt="PostgreSQL" title="PostgreSQL" /> | <img src="https://skillicons.dev/icons?i=git&theme=dark" height="32" alt="Git" title="Git" /> | <img src="https://img.shields.io/badge/Oracle-F80000?style=flat&logo=oracle&logoColor=white" height="28" alt="Oracle" title="Oracle" /> |
+| <img src="https://skillicons.dev/icons?i=java&theme=dark" height="32" alt="Java" title="Java" /> | <img src="https://skillicons.dev/icons?i=spring&theme=dark" height="32" alt="Spring Boot" title="Spring Boot" /> | <img src="https://skillicons.dev/icons?i=mongodb&theme=dark" height="32" alt="MongoDB" title="MongoDB" /> | <img src="https://skillicons.dev/icons?i=github&theme=dark" height="32" alt="GitHub" title="GitHub" /> | <img src="https://img.shields.io/badge/Jira-0052CC?style=flat&logo=jira&logoColor=white" height="28" alt="Jira" title="Jira" /> |
+| <img src="https://skillicons.dev/icons?i=js&theme=dark" height="32" alt="JavaScript" title="JavaScript" /> | <img src="https://skillicons.dev/icons?i=fastapi&theme=dark" height="32" alt="FastAPI" title="FastAPI" /> | <img src="https://skillicons.dev/icons?i=pytorch&theme=dark" height="32" alt="PyTorch" title="PyTorch" /> | <img src="https://skillicons.dev/icons?i=linux&theme=dark" height="32" alt="Linux" title="Linux" /> | <img src="https://img.shields.io/badge/REST_API-2f81f7?style=flat&logo=fastapi&logoColor=white" height="28" alt="REST API" title="REST API" /> |
+| <img src="https://skillicons.dev/icons?i=html&theme=dark" height="32" alt="HTML" title="HTML" /> | <img src="https://skillicons.dev/icons?i=react&theme=dark" height="32" alt="React" title="React" /> | <img src="https://skillicons.dev/icons?i=tensorflow&theme=dark" height="32" alt="TensorFlow" title="TensorFlow" /> | <img src="https://skillicons.dev/icons?i=idea&theme=dark" height="32" alt="IntelliJ IDEA" title="IntelliJ IDEA" /> | |
+| <img src="https://skillicons.dev/icons?i=css&theme=dark" height="32" alt="CSS" title="CSS" /> | | | <img src="https://skillicons.dev/icons?i=vscode&theme=dark" height="32" alt="VS Code" title="VS Code" /> | |
+| <img src="https://skillicons.dev/icons?i=scala&theme=dark" height="32" alt="Scala" title="Scala" /> | | | <img src="https://skillicons.dev/icons?i=postman&theme=dark" height="32" alt="Postman" title="Postman" /> | |
+| <img src="https://skillicons.dev/icons?i=bash&theme=dark" height="32" alt="Bash" title="Bash" /> | | | <img src="https://skillicons.dev/icons?i=figma&theme=dark" height="32" alt="Figma" title="Figma" /> | |
+| <img src="https://skillicons.dev/icons?i=sql&theme=dark" height="32" alt="SQL" title="SQL" /> | | | <img src="https://skillicons.dev/icons?i=notion&theme=dark" height="32" alt="Notion" title="Notion" /> | |
 
 </div>
+
+<p align="center"><em>status: learning · environment: development</em></p>
 
 ---
 
