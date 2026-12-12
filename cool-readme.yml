@@ -1,0 +1,59 @@
+# GitHub Cool Readme configuration
+# See https://github.com/pedrocatalao/github-cool-readme
+
+user: pabox123
+
+# Cards to show, in README order
+show: [summary, languages, streaks]
+
+# Count private repos and organization repos in the numbers
+count:
+  private: true
+  orgs: true
+
+# Visual style: classic, dotmatrix, floating, or oled
+# Color: github, amber, green, purple, cyan, red, blue, cyber
+# Background: hex color without # (e.g., 0d0b07 for dark amber panel)
+# Animations: true for animated transitions, false for static
+look:
+  style: floating
+  color: purple
+  background: 1a1a2e
+  animations: true
+  border: false
+
+# Per-card settings
+cards:
+  summary:
+    title: GitHub Stats
+    ring: percent  # or "github" for GitHub logo in the ring
+  languages:
+    title: Most Used Languages
+    count: 6
+    hide: []
+    repos: {}
+    other: true
+  streaks:
+    title: Streaks
+  # Available but not shown (add to 'show' to enable):
+  # contributions:
+  #   title: Notable Contributions
+  #   count: 6
+  #   open: true
+  #   pin: []
+  #   hide: []
+  # weekly:
+  #   title: Weekly Rhythm
+  # about:
+  #   title: About
+  #   headline: null
+  #   lines: []
+  #   facts: {}
+  # repos:
+  #   title: Top Repos
+  #   count: 6
+  #   hide: []
+  # downloads:
+  #   title: Most Downloaded
+  #   count: 6
+  #   hide: []

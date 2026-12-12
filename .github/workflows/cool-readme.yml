@@ -1,0 +1,63 @@
+# GitHub Cool Readme cards workflow
+# Generates animated SVG stat cards and publishes them to the 'cards' branch
+# Cards are then referenced in README.md via raw.githubusercontent.com URLs
+
+name: Update README Cards
+
+on:
+  schedule:
+    - cron: '39 */2 * * *'   # Every 2 hours (at minute 39)
+  workflow_dispatch:         # Manual trigger
+
+permissions:
+  contents: write
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate Cool README cards
+        uses: pedrocatalao/github-cool-readme@v1
+        with:
+          token: ${{ secrets.CARDS_TOKEN }}
+          config: cool-readme.yml
+          output: ${{ runner.temp }}/cards
+
+      - name: Publish cards to cards branch
+        run: |
+          # If no cards generated (show: []), exit gracefully
+          if ! ls "${{ runner.temp }}"/cards/*.svg >/dev/null 2>&1; then
+            echo "No cards generated (show: [] in config)"
+            exit 0
+          fi
+
+          # Fetch existing cards branch if it exists
+          git fetch --quiet --depth 1 origin cards:refs/remotes/origin/cards 2>/dev/null || true
+
+          # Create orphan cards branch
+          git switch --quiet --orphan cards
+
+          # Copy generated SVGs
+          cp "${{ runner.temp }}"/cards/*.svg .
+
+          # Configure git
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+
+          # Add and commit
+          git add -- *.svg
+          git commit --quiet -m 'Update README cards'
+
+          # Push only if there are changes
+          if git rev-parse --quiet --verify origin/cards >/dev/null && git diff --quiet origin/cards HEAD; then
+            echo "No changes to cards"
+            exit 0
+          fi
+
+          git push --force origin cards
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
